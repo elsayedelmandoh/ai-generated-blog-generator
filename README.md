@@ -39,6 +39,8 @@ To run the application:
 
 ## Hosting
   [Link](https://ai-generated-blog-generator-hdtz5aeasn5h3bgcm93bms.streamlit.app/)
+
+Hugging Face: [AI-Generated-Blog-Generator](https://huggingface.co/spaces/elsayedelmandoh/AI-Generated-Blog-Generator) - the Space behind the demo.
   
 ## Contributing
 
